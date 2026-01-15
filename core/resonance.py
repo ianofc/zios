@@ -1,5 +1,4 @@
 class ResonanceEngine:
-    """Motor de Proatividade: Decide quando o Zios deve intervir."""
-    def calculate(self, utility, urgency, interruption_cost):
-        score = (utility * urgency) - interruption_cost
-        return score > 0.75  # Limiar de intervenção
+    """Motor de Proatividade (The Sims Logic)."""
+    def should_intervene(self, context):
+        return context.get("urgency", 0) > 0.8
